@@ -1,0 +1,11 @@
+# CPU-only PyTorch wheels (small, fast to install on Streamlit Cloud)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+torchvision>=0.17
+streamlit>=1.50
+numpy
+pandas
+pillow
+scikit-image
+matplotlib
+plotly
